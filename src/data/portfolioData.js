@@ -1,3 +1,5 @@
+const asset = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 export const ACCENT_THEMES = [
   { id: 'crimson', label: 'Crimson', color: '#e54b4b' },
   { id: 'blue', label: 'Royal Blue', color: '#4169e1' },
@@ -22,10 +24,10 @@ export const PROFILE = {
     'Public Speaker',
   ],
   tagline: 'Full Stack Developer | DevOps & Cloud',
-  heroImage: '/img/slider/greg-rakozy-0LU4vO5iFpM-unsplash.jpg',
-  portraitImage: '/img/about/IMG_0221.JPG',
-  logoForLightBg: '/img/logo/new_logo.png',
-  logoForDarkBg: '/img/logo/logo_dark.png',
+  heroImage:asset('/img/slider/greg-rakozy-0LU4vO5iFpM-unsplash.jpg'),
+  portraitImage: asset('/img/about/IMG_0221.JPG'),
+  logoForLightBg: asset('/img/logo/new_logo.png'),
+  logoForDarkBg:asset('/img/logo/logo_dark.png'),
   cvUrl: 'https://drive.google.com/file/d/1H_vRVxIhh4_XMgnqnUfGZiYOrfgpFGzY/view?usp=sharing',
   bio: "Hello! I'm Allan Ignatius — a Software Designer, DevOps & Cloud enthusiast, Front-End Developer, and UI/UX Designer with a strong passion for creating intuitive, engaging, and impactful digital experiences. I'm dedicated to combining creativity, design thinking, and technical expertise to transform ideas into meaningful digital solutions. With experience in front-end development, web development, and UI/UX design, I focus on building responsive, user-centered interfaces that are both visually appealing and functional. I genuinely enjoy every stage of the design process—from understanding ideas and collaborating with others to designing thoughtful experiences and bringing them to life through technology.",
   highlights: [
