@@ -92,7 +92,7 @@ export const CERTIFICATES = [
     certificates: [
       {
         label: 'Internship Certificate',
-        image: '/img/placeholders/certifi/Dreams Technologies Hub intern Certificate_page-0001.jpg',
+        image:  asset('/img/placeholders/certifi/Dreams Technologies Hub intern Certificate_page-0001.jpg'),
       },
     ],
   },
