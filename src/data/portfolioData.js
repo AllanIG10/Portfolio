@@ -87,7 +87,7 @@ export const CERTIFICATES = [
     title: 'FrontEnd Development (Internship)',
     issuer: 'Dreams Technologies, UK and India',
     category: 'Internships',
-    thumbnail: '/img/covers/frontend-cover.jpg',
+    thumbnail: asset('/img/covers/frontend-cover.jpg'),
     description: 'Completed a hands-on Front-End Development internship building responsive user interfaces and collaborating across international engineering workflows.',
     certificates: [
       {
@@ -101,20 +101,20 @@ export const CERTIFICATES = [
     title: 'Full-Stack Development (Internship)',
     issuer: 'Ruddo Education Solutions',
     category: 'Internships',
-    thumbnail: '/img/covers/fullstack-cover.jpg',
+    thumbnail:  asset('/img/covers/fullstack-cover.jpg'),
     description: 'Successfully completed intensive full-stack training, live project implementation, and internship deliverables covering frontend and backend workflows.',
     certificates: [
       {
         label: 'Course Completion Certificate',
-        image: '/img/placeholders/certifi/Course Completion Certificate (1).jpg',
+        image:  asset('/img/placeholders/certifi/Course Completion Certificate (1).jpg'),
       },
       {
         label: 'Internship Completion Certificate',
-        image: '/img/placeholders/certifi/Internship Completion Certificate.jpg',
+        image:  asset('/img/placeholders/certifi/Internship Completion Certificate.jpg'),
       },
       {
         label: 'Project Completion Certificate',
-        image: '/img/placeholders/certifi/Project Completion Certificate.jpg',
+        image:  asset('/img/placeholders/certifi/Project Completion Certificate.jpg'),
       },
     ],
   },
@@ -123,12 +123,12 @@ export const CERTIFICATES = [
     title: 'Cyber Security (Workshop)',
     issuer: 'NIT Trichy',
     category: 'Workshops',
-    thumbnail: '/img/covers/cybersecurity-cover.jpg',
+    thumbnail:  asset('/img/covers/cybersecurity-cover.jpg'),
     description: 'Specialized technical workshop at National Institute of Technology, Tiruchirappalli covering network security, cryptography, and ethical hacking.',
     certificates: [
       {
         label: 'Workshop Certificate',
-        image: '/img/placeholders/certifi/cyber_sec.jpg',
+        image:  asset('/img/placeholders/certifi/cyber_sec.jpg'),
       },
     ],
   },
@@ -137,12 +137,12 @@ export const CERTIFICATES = [
     title: 'Data Science (Workshop)',
     issuer: 'NIT Trichy',
     category: 'Workshops',
-    thumbnail: '/img/covers/datascience-cover.jpg',
+    thumbnail:  asset('/img/covers/datascience-cover.jpg'),
     description: 'Hands-on workshop at National Institute of Technology, Tiruchirappalli exploring data analysis pipelines and machine learning fundamentals.',
     certificates: [
       {
         label: 'Workshop Certificate',
-        image: '/img/placeholders/certifi/Data_sci.jpg',
+        image:  asset('/img/placeholders/certifi/Data_sci.jpg'),
       },
     ],
   },
@@ -151,12 +151,12 @@ export const CERTIFICATES = [
     title: 'Oracle Certified Foundations Associate',
     issuer: 'ORACLE University',
     category: 'Cloud & AI',
-    thumbnail: '/img/covers/oracle-cloud-cover.jpg',
+    thumbnail:  asset('/img/covers/oracle-cloud-cover.jpg'),
     description: 'Validated foundational expertise in Oracle Cloud Infrastructure core services, identity management, networking, and cloud architecture.',
     certificates: [
       {
         label: 'Oracle Foundations Associate',
-        image: '/img/placeholders/certifi/Oracle Cloud_page-0001.jpg',
+        image:  asset('/img/placeholders/certifi/Oracle Cloud_page-0001.jpg'),
       },
     ],
   },
@@ -165,12 +165,12 @@ export const CERTIFICATES = [
     title: 'Oracle Cloud Infrastructure AI Foundations',
     issuer: 'ORACLE University',
     category: 'Cloud & AI',
-    thumbnail: '/img/covers/ai-foundations-cover.jpg',
+    thumbnail:  asset('/img/covers/ai-foundations-cover.jpg'),
     description: 'Certified in Oracle Cloud Infrastructure AI Foundations, covering machine learning, deep learning, and generative AI services on OCI.',
     certificates: [
       {
         label: 'OCI AI Foundations',
-        image: '/img/placeholders/certifi/Oracle Cloud_2.jpg',
+        image:  asset('/img/placeholders/certifi/Oracle Cloud_2.jpg'),
       },
     ],
   },
@@ -266,7 +266,7 @@ export const NEWS_ITEMS = [
     category: 'Leadership',
     organization: 'Adithya Institute of Technology – Department of CSE',
     date: '26th September 2025',
-    image: '/img/placeholders/president.jpg',
+    image:  asset('/img/placeholders/president.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'It is a moment of great honor and pride as Allan Ignatius A has been elevated as the President of the Computer Science and Engineering Association for the academic year 2025–2026 at Adithya Institute of Technology. This achievement stands as a testament to his dedication, leadership qualities, and consistent involvement in academic and departmental activities.',
@@ -282,7 +282,7 @@ export const NEWS_ITEMS = [
     category: 'Leadership',
     organization: 'Rotaract Club of Coimbatore Sparks',
     date: '27th July 2025',
-    image: '/img/placeholders/vice-president.jpg',
+    image:  asset('/img/placeholders/vice-president.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'Being elevated as the Vice-President of the Rotaract Club of Coimbatore Sparks for the year 2025–2026 marks a significant milestone in my personal and professional journey. This position reflects the trust and recognition I have earned through active involvement, teamwork, and consistent contributions to the club’s initiatives. It provides me with an opportunity to take on greater responsibilities, lead with integrity, and drive projects that align with the Rotaract mission of creating meaningful social impact and empowering youth.',
@@ -298,7 +298,7 @@ export const NEWS_ITEMS = [
     category: 'Leadership',
     organization: 'The Rotary Club of Coimbatore',
     date: '1st May 2025',
-    image: '/img/placeholders/leadership.jpg',
+    image:  asset('/img/placeholders/leadership.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'I am honored to have graduated from the “As I Evolve” leadership development program, an initiative organized by the Rotary Club of Coimbatore. This prestigious program was designed to nurture young professionals and student leaders through a series of interactive sessions focused on self-discovery, leadership enhancement, and community service. Graduating from this program signifies the successful completion of a journey that encouraged personal transformation and professional growth under the mentorship of distinguished Rotarians and industry experts.',
@@ -314,7 +314,7 @@ export const NEWS_ITEMS = [
     category: 'Workshops',
     organization: 'National Institute of Technology (NIT), Trichy',
     date: '8th March 2025',
-    image: '/img/placeholders/nit-workshop.jpg',
+    image:  asset('/img/placeholders/nit-workshop.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'I had the privilege of completing a specialized workshop on Cyber Security and Data Science conducted at the National Institute of Technology (NIT), Tiruchirappalli. This workshop provided an in-depth understanding of the modern challenges and advancements in the fields of data protection, ethical hacking, and data-driven technologies. Attending this program at one of India’s premier technical institutions offered me an enriching academic and practical learning experience guided by expert faculty and industry professionals.',
@@ -330,7 +330,7 @@ export const NEWS_ITEMS = [
     category: 'Editorial',
     organization: 'Adithya Institute of Technology – Department of CSE',
     date: '15th October 2024',
-    image: '/img/placeholders/joint-editor.jpg',
+    image:  asset('/img/placeholders/joint-editor.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'In 2024, I was honored to be appointed as Joint Editor for the Computer Science and Engineering Association at Adithya Institute of Technology. In this prestigious role, I was entrusted with overseeing the association’s editorial content, maintaining the accuracy and quality of technical publications, and ensuring that all communications reflected professionalism and clarity. This position allowed me to work closely with faculty advisors and student members, fostering a culture of excellence in content creation and knowledge dissemination across the department.',
@@ -346,7 +346,7 @@ export const NEWS_ITEMS = [
     category: 'Editorial',
     organization: 'Rotaract Club of Adithya',
     date: '23rd September 2023',
-    image: '/img/placeholders/public-image.jpg',
+    image:  asset('/img/placeholders/public-image.jpg'),
     readTime: '2 min read',
     paragraphs: [
       'In 2023–24, I had the honor of being appointed as Public Image for the Rotaract Club of Adithya Institute of Technology. In this role, I was entrusted with managing the club’s public presence, maintaining its reputation, and effectively communicating its vision, values, and initiatives. I represented the club professionally to students, faculty, and external stakeholders, ensuring that every activity reflected the club’s mission of service, leadership, and community engagement.',
